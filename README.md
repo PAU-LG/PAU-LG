@@ -1,3 +1,7 @@
+<div align="center">
+  <img src="./banner-github.png" width="100%" alt="Banner de Paula Andrea López Gómez"/>
+</div>
+
 ## Hi there 👋
 
 <!--
