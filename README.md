@@ -43,9 +43,6 @@ Desarrollo web para visibilizar emprendimientos de la región, con participació
   <a href="https://github.com/PAU-LG/laboratorio-aws-sistema-procesamiento-pedidos">
     <img src="https://github-readme-stats.vercel.app/api/pin/?username=PAU-LG&repo=laboratorio-aws-sistema-procesamiento-pedidos&theme=tokyonight&hide_border=true" />
   </a>
-  <a href="https://github.com/PAU-LG/Demo-codepipeline-practica">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=PAU-LG&repo=Demo-codepipeline-practica&theme=tokyonight&hide_border=true" />
-  </a>
 </div>
 
 ## Estadísticas de GitHub
