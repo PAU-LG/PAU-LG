@@ -2,67 +2,51 @@
   <img src="./banner-github.png" width="100%" alt="Banner de Paula Andrea López Gómez"/>
 </div>
 
-## Hola 👋
+## Hola👋 Soy Paula
 
-## 👩‍💻 Sobre mí
+### Ingeniera de Sistemas | Desarrollo de Software y Computación en la Nube 
+Soy Ingeniera de Sistemas de la **Universidad de Cundinamarca**, interesada en el desarrollo de soluciones tecnológicas, la computación en la nube y la automatización de procesos.
 
-Soy **Paula Andrea López Gómez**, Ingeniera de Sistemas de la Universidad de Cundinamarca.
+He participado en proyectos de desarrollo web y aplicaciones multiplataforma, además de realizar laboratorios prácticos con servicios de AWS e infraestructura como código utilizando Terraform.
 
-Me interesa el desarrollo de software y la computación en la nube. He participado en proyectos de desarrollo web y aplicaciones multiplataforma, así como en laboratorios prácticos con servicios de AWS.
+Me caracterizo por mi curiosidad, capacidad de aprendizaje y motivación por asumir nuevos retos tecnológicos. Actualmente continúo fortaleciendo mis conocimientos en desarrollo de software, Cloud Computing y tecnologías emergentes.
 
-Actualmente continúo fortaleciendo mis habilidades en tecnologías cloud, automatización e infraestructura tecnológica, mientras exploro nuevas herramientas para construir soluciones innovadoras.
-
-- Ingeniera de Sistemas.
-- Interés en Cloud Computing y servicios AWS.
-- Desarrollo web y aplicaciones multiplataforma.
-- Gestión de bases de datos.
-- Aprendizaje continuo y desarrollo de soluciones tecnológicas.
+**Mi objetivo:** contribuir al desarrollo de soluciones tecnológicas eficientes, innovadoras y orientadas a las necesidades de las organizaciones.
 
 ## Tecnologías y herramientas
 
-### Desarrollo
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-
-### Computación en la nube
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-
-### Bases de datos y backend
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
-
-### Herramientas
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
-![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+<div align="center">
+  <img src="https://skillicons.dev/icons?i=python,js,html,css,mysql,mongodb,firebase,aws,docker,linux,terraform,git,github,vscode&theme=dark" />
+</div>
 
 
 ## Proyectos destacados
 
-### TriHélix – Aplicación multiplataforma
-Proyecto de grado e investigación desarrollado en la Universidad de Cundinamarca. Aplicación orientada a fortalecer la articulación entre universidades, empresas y entidades gubernamentales.
+### TriHélix | Aplicación multiplataforma
+Proyecto de grado e investigación de la Universidad de Cundinamarca, orientado a conectar universidades, empresas y entidades gubernamentales.
 
-- **Tecnologías:** FlutterFlow y Firebase.
-- **Participación:** Desarrollo de la aplicación.
+**Tecnologías:** FlutterFlow · Firebase
 
 ### Plataforma de emprendimientos regionales
-Desarrollo de una plataforma web para visibilizar emprendimientos de la región, incluyendo la sección de emprendimientos de Ubaté.
+Desarrollo web para visibilizar emprendimientos de la región, con participación en la sección de Ubaté.
 
-- **Tecnologías:** HTML, CSS y JavaScript.
-- **Participación:** Desarrollo web, diseño y organización de información.
-- **[Visitar plataforma](https://angieepaez.github.io/Plataforma_TriHelix/index.html)**
-- **[Ver sección de Ubaté](https://angieepaez.github.io/Plataforma_TriHelix/ubate.html)**
+**Tecnologías:** HTML · CSS · JavaScript
 
-### Laboratorios prácticos de AWS
-Ejercicios de aprendizaje enfocados en arquitectura y servicios de computación en la nube.
+🔗 [Visitar plataforma](https://angieepaez.github.io/Plataforma_TriHelix/index.html) · [Ver sección de Ubaté](https://angieepaez.github.io/Plataforma_TriHelix/ubate.html)
 
-- **[EC2-Terraform-Betek](https://github.com/PAU-LG/EC2-Terraform-Betek):** Infraestructura como código en AWS utilizando Terraform, EC2, IAM y Security Groups.
-- **[Sistema de procesamiento de pedidos AWS](https://github.com/PAU-LG/laboratorio-aws-sistema-procesamiento-pedidos):** Arquitectura serverless para automatizar el procesamiento de pedidos mediante servicios de AWS.
-- **[Demo CodePipeline](https://github.com/PAU-LG/Demo-codepipeline-practica):** Práctica de integración y despliegue continuo utilizando AWS CodePipeline.
+### Cloud Computing | AWS y Terraform
+
+<div align="center">
+  <a href="https://github.com/PAU-LG/EC2-Terraform-Betek">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=PAU-LG&repo=EC2-Terraform-Betek&theme=tokyonight&hide_border=true" />
+  </a>
+  <a href="https://github.com/PAU-LG/laboratorio-aws-sistema-procesamiento-pedidos">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=PAU-LG&repo=laboratorio-aws-sistema-procesamiento-pedidos&theme=tokyonight&hide_border=true" />
+  </a>
+  <a href="https://github.com/PAU-LG/Demo-codepipeline-practica">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=PAU-LG&repo=Demo-codepipeline-practica&theme=tokyonight&hide_border=true" />
+  </a>
+</div>
 
 ## Estadísticas de GitHub
 
@@ -71,11 +55,23 @@ Ejercicios de aprendizaje enfocados en arquitectura y servicios de computación 
   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=PAU-LG&layout=compact&theme=tokyonight&hide_border=true&locale=es" />
 </div>
 
-## Contacto
 
-- **Correo:** [paulalopezg21@gmail.com](mailto:paulalopezg21@gmail.com)
-- **LinkedIn:** [Mi perfil profesional](https://www.linkedin.com/in/paula-lópez-ing-sistemas/)
-- **GitHub:** [PAU-LG](https://github.com/PAU-LG)
+## Conecta conmigo
+
+<div align="center">
+
+<a href="mailto:paulalopezg21@gmail.com">
+  <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+</a>
+<a href="https://www.linkedin.com/in/paula-lópez-ing-sistemas/">
+  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
+<a href="https://github.com/PAU-LG">
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+
+</div>
+
 
 
 
